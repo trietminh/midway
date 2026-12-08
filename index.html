@@ -103,24 +103,44 @@
       .gcard .view{font-size:12.5px;font-weight:700;color:var(--gold)}
       .empty{display:none;border:1px dashed var(--line);border-radius:10px;padding:22px;text-align:center;color:var(--muted)}
 
-      /* hero detail modal */
-      .modal{position:fixed;inset:0;z-index:90;display:none;align-items:flex-end;justify-content:center;background:rgba(5,3,10,.72)}
-      .modal.open{display:flex}
-      .modal-box{background:var(--bg2);border:1px solid var(--line-gold);border-radius:14px 14px 0 0;width:100%;max-width:760px;max-height:92vh;overflow-y:auto;padding:0 0 26px}
-      @media(min-width:700px){.modal{align-items:center}.modal-box{border-radius:14px}}
-      .modal-box .mhero{position:relative}
-      .modal-box .mhero img{width:100%;height:210px;object-fit:cover;object-position:top}
-      .modal-box .mclose{position:absolute;top:10px;right:10px;background:rgba(10,6,18,.85);border:1px solid var(--line-gold);color:var(--cream);border-radius:8px;width:42px;height:42px;font-size:19px;cursor:pointer}
-      .modal-box .mbody{padding:16px 20px 0}
-      .modal-box h3{font-family:Cinzel,serif;font-size:24px;margin:0 0 4px;color:#fdf6e3}
-      .modal-box h4{font-size:15px;margin:18px 0 7px;color:var(--gold);letter-spacing:.02em}
-      .modal-box p{font-size:14.5px;color:#ddd3ba;margin:0}
-      .chips{display:flex;flex-wrap:wrap;gap:7px}
-      .chips span{background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:13px;font-weight:600}
-      .modal-box ul{margin:6px 0;padding-left:20px}
-      .modal-box li{font-size:14.5px;color:#ddd3ba;margin:4px 0}
-      .modal-box li b{color:var(--cream)}
-
+      /* hero detail page (trang chi tiet noi bo, khong popup) */
+      .hpage{padding-top:18px}
+      .backlink{display:inline-flex;align-items:center;gap:7px;background:var(--panel);border:1px solid var(--line-gold);color:var(--gold);border-radius:8px;padding:9px 15px;font-size:14px;font-weight:700;text-decoration:none;min-height:42px}
+      .backlink:hover{background:var(--panel2)}
+      .hp-head{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:20px;margin:16px 0 6px;background:var(--panel);border:1px solid var(--line-gold);border-radius:12px;overflow:hidden}
+      @media(max-width:680px){.hp-head{grid-template-columns:1fr}}
+      .hp-head img{width:100%;height:100%;min-height:220px;object-fit:cover;object-position:top}
+      .hp-headtx{padding:20px 22px 22px}
+      .hp-headtx h2{font-family:Cinzel,serif;font-size:clamp(26px,4.4vw,38px);margin:0 0 8px;color:#fdf6e3}
+      .hp-meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 12px;font-size:13.5px}
+      .hp-meta .grp{border:1px solid var(--line);background:var(--bg2);border-radius:999px;padding:3px 11px;font-weight:600;color:#d9cfb8}
+      .hp-intro{margin:0;font-size:15.5px;color:#e8e0cf}
+      .hp-role{margin:10px 0 0;font-size:14.5px;color:var(--muted)}
+      .hp-sec{padding:22px 0 2px}
+      .hp-sec>h3{font-family:Cinzel,serif;font-size:20px;margin:0 0 6px;color:#fdf6e3;border-bottom:1px solid var(--line);padding-bottom:8px}
+      .hp-note{margin:0 0 12px;font-size:13.5px;color:var(--muted)}
+      .abgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}
+      @media(max-width:680px){.abgrid{grid-template-columns:1fr}}
+      .abcard{background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:11px 14px}
+      .abcard b{display:block;font-size:15px;color:var(--gold-soft);margin-bottom:2px}
+      .abcard p{margin:0;font-size:14px;color:#ddd3ba}
+      .souvlist{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}
+      @media(max-width:680px){.souvlist{grid-template-columns:1fr}}
+      .svitem{background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:11px 14px}
+      .svitem b{font-size:15px;color:var(--cream)}
+      .svitem .ex{display:inline-block;font-size:11px;font-weight:800;color:var(--gold);border:1px solid var(--line-gold);border-radius:4px;padding:1px 7px;margin-left:7px;vertical-align:2px}
+      .svitem p{margin:4px 0 0;font-size:13px;color:var(--muted)}
+      .poolgrid{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+      @media(max-width:680px){.poolgrid{grid-template-columns:1fr}}
+      .poolcard{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+      .poolcard h4{margin:0 0 6px;font-size:16px;color:var(--gold)}
+      .poolcard p{margin:0;font-size:14px;color:#ddd3ba}
+      .augchips{display:flex;flex-wrap:wrap;gap:7px}
+      .augchips span{background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:12.5px;font-weight:600;color:#d9cfb8}
+      .hp-tip{font-size:15px;color:#ddd3ba;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 17px;margin:0}
+      .hp-nav{display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;margin:26px 0 34px}
+      .hp-nav a{background:var(--panel);border:1px solid var(--line);color:var(--cream);border-radius:8px;padding:10px 15px;font-size:14px;font-weight:700;text-decoration:none}
+      .hp-nav a:hover{border-color:var(--gold);color:var(--gold)}
       /* databases overview */
       .db{display:grid;grid-template-columns:1fr 1fr;gap:12px}
       @media(max-width:680px){.db{grid-template-columns:1fr}}
@@ -532,25 +552,51 @@
       </footer>
     </main>
 
-    <!-- ======= HERO DETAIL ======= -->
-    <div class="modal" id="heroModal" role="dialog" aria-modal="true" aria-label="Chi tiết hero">
-      <div class="modal-box">
-        <div class="mhero">
-          <img id="mImg" alt="" />
-          <button class="mclose" id="mClose" type="button" aria-label="Đóng chi tiết hero">✕</button>
-        </div>
-        <div class="mbody">
-          <h3 id="mName"></h3>
-          <p id="mMeta"></p>
-          <h4>Abilities</h4>
-          <div class="chips" id="mAbilities"></div>
-          <h4>Souvenirs độc quyền</h4>
-          <ul id="mSouv"></ul>
-          <h4>Gợi ý chơi</h4>
-          <p id="mTip"></p>
-          <p style="margin-top:14px"><a id="mSource" href="https://midwaymadness.org/" target="_blank" rel="noopener">Xem trang hero đầy đủ tại midwaymadness.org ↗</a></p>
+    <!-- ======= HERO DETAIL PAGE (trang noi bo #/hero/<slug>) ======= -->
+    <div class="wrap hpage" id="heroPage" hidden>
+      <p style="margin:0"><a class="backlink" href="#tat-ca-heroes">&larr; Quay lại danh sách 29 heroes</a></p>
+      <div class="hp-head">
+        <img id="hpImg" alt="" />
+        <div class="hp-headtx">
+          <h2 id="hpName"></h2>
+          <p class="hp-meta" id="hpMeta"></p>
+          <p class="hp-intro" id="hpIntro"></p>
+          <p class="hp-role" id="hpRole"></p>
         </div>
       </div>
+      <section class="hp-sec">
+        <h3>Abilities &mdash; bộ kỹ năng</h3>
+        <p class="hp-note">Tên skill giữ nguyên tiếng Anh, phần mô tả là tiếng Việt theo cách skill vận hành trong Midway of Madness.</p>
+        <div class="abgrid" id="hpAbilities"></div>
+      </section>
+      <section class="hp-sec">
+        <h3>Souvenirs độc quyền (Exclusive)</h3>
+        <p class="hp-note" id="hpSouvNote"></p>
+        <div class="souvlist" id="hpSouv"></div>
+      </section>
+      <section class="hp-sec">
+        <h3>Kho Main &amp; Flex của hero</h3>
+        <div class="poolgrid" id="hpPools"></div>
+      </section>
+      <section class="hp-sec">
+        <h3>Augments liên quan</h3>
+        <p class="hp-note" id="hpAugNote"></p>
+        <div class="augchips" id="hpAug"></div>
+      </section>
+      <section class="hp-sec">
+        <h3>Antiques gợi ý</h3>
+        <p class="hp-note">Gợi ý theo lối chơi của hero &mdash; chi tiết đủ 27 Antiques và công thức ở <a href="#antiques">mục Antiques</a> của trang.</p>
+        <div class="antgrid" id="hpAnt"></div>
+      </section>
+      <section class="hp-sec">
+        <h3>Gợi ý chơi</h3>
+        <p class="hp-tip" id="hpTip"></p>
+      </section>
+      <nav class="hp-nav" aria-label="Chuyển hero">
+        <a id="hpPrev" href="#tat-ca-heroes">&larr; Hero trước</a>
+        <a href="#tat-ca-heroes">Danh sách 29 heroes</a>
+        <a id="hpNext" href="#tat-ca-heroes">Hero tiếp &rarr;</a>
+      </nav>
     </div>
 
     <script>
@@ -605,27 +651,303 @@
       var UNLOCK = {free:{t:"Miễn phí · 0 Cogs", c:"u-free"}, cog:{t:"Mở ngay · 100 Cogs", c:"u-cog"}, wave2:{t:"Wave 2 · Ch. 2 + 100 Cogs", c:"u-wave"}};
       var SLUGS = {crystal_maiden:"crystal-maiden", dark_seer:"dark-seer", gyrocopter:"gyrocopter", hoodwink:"hoodwink", kunkka:"kunkka", legion_commander:"legion-commander", lina:"lina", shredder:"timbersaw", axe:"axe", kez:"kez", largo:"largo", marci:"marci", mirana:"mirana", muerta:"muerta", snapfire:"snapfire", sniper:"sniper", techies:"techies", troll_warlord:"troll-warlord", venomancer:"venomancer", void_spirit:"void-spirit", arc_warden:"arc-warden", dazzle:"dazzle", invoker:"invoker", keeper_of_the_light:"keeper-of-the-light", mars:"mars", oracle:"oracle", spirit_breaker:"spirit-breaker", ursa:"ursa", windrunner:"windranger"};
 
-      /* ----- hero detail modal ----- */
-      var modal = document.getElementById('heroModal');
-      function openHero(h){
-        document.getElementById('mImg').src = IMG[h.img] || '';
-        document.getElementById('mImg').alt = h.n;
-        document.getElementById('mName').textContent = h.n;
-        var u = UNLOCK[h.g];
-        document.getElementById('mMeta').innerHTML = '<span class="tbadge t'+h.t+'">Bậc '+h.t+'</span> &nbsp;<span class="unlock '+u.c+'">'+u.t+'</span><br/>' + h.role;
-        document.getElementById('mAbilities').innerHTML = h.ab.map(function(a){ return '<span>'+a+'</span>'; }).join('');
-        document.getElementById('mSouv').innerHTML = h.s.map(function(x){ return '<li><b>'+x+'</b></li>'; }).join('')
-          + '<li style="color:var(--muted)">Mỗi hero có đủ 4 Souvenirs độc quyền (Invoker đủ 5 món) trong kho Main 16 món, kèm 15–19 món Flex — danh sách trên là toàn bộ Exclusive Souvenirs của hero này.</li>';
-        document.getElementById('mTip').textContent = h.tip;
-        document.getElementById('mSource').href = 'https://midwaymadness.org/heroes/' + (SLUGS[h.img] || '');
-        modal.classList.add('open');
-        document.body.style.overflow = 'hidden';
-      }
-      function closeHero(){ modal.classList.remove('open'); document.body.style.overflow = ''; }
-      document.getElementById('mClose').addEventListener('click', closeHero);
-      modal.addEventListener('click', function(e){ if(e.target === modal) closeHero(); });
-      document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeHero(); });
+      /* Mo ta tieng Viet cho tung ability (ten skill giu tieng Anh) */
+      var AB_VI = {
+        "Crystal Nova":"Nổ băng diện rộng: gây sát thương phép và làm chậm địch trong vùng nổ.",
+        "Frostbite":"Đóng băng một kẻ địch tại chỗ, gây sát thương theo thời gian và cấm di chuyển trong lúc bị đóng băng.",
+        "Arcane Aura":"Hào quang toàn bản đồ: tăng hồi mana cho mọi đồng minh, giúp cả đội xả skill liên tục.",
+        "Freezing Field":"Gồng chiêu tại chỗ: tạo bão băng nổ liên tục quanh người, sát thương và làm chậm diện rộng.",
+        "Glacial Guard":"Nội tại: mana đã tiêu chuyển thành khiên chắn, càng xả skill càng khó bị hạ gục.",
+        "Vacuum":"Hút toàn bộ địch trong vùng về một điểm, gom cụm để đội dội sát thương diện rộng.",
+        "Ion Shell":"Gắn vỏ năng lượng lên một đơn vị: gây sát thương phép liên tục cho địch đứng xung quanh.",
+        "Surge":"Tăng tốc chạy mạnh cho đồng minh; trong Midway còn để lại vệt gây sát thương và làm chậm địch đuổi theo.",
+        "Wall of Replica":"Dựng tường năng lượng: địch bước qua bị tạo bản sao ảo quay lại đánh chúng.",
+        "Normal Punch":"Nội tại: đòn đánh thường định kỳ hóa thành cú đấm cực mạnh, choáng và đẩy lùi tỉ lệ theo quãng đường Dark Seer đã chạy.",
+        "Rocket Barrage":"Phóng loạt rocket vào địch quanh người trong vài giây, mạnh khi đứng gần mục tiêu.",
+        "Homing Missile":"Thả tên lửa truy đuổi: bay tới mục tiêu, choáng và gây sát thương; địch bắn hạ được giữa đường.",
+        "Flak Cannon":"Các đòn đánh kế tiếp bắn lan ra mọi địch trong tầm, dọn wave cực nhanh.",
+        "Call Down":"Gọi hai đợt không kích xuống một vùng: làm chậm mạnh và gây sát thương lớn.",
+        "Side Gunner":"Nội tại: súng phụ tự động bắn thêm một mục tiêu nữa mỗi khi Gyrocopter đánh thường.",
+        "Afterburner":"Nội tại: tăng tốc độ di chuyển, chạy càng thoáng càng khó bị bắt.",
+        "Acorn Shot":"Bắn hạt sồi nảy giữa các mục tiêu và cây cối, gây sát thương và làm chậm.",
+        "Bushwhack":"Ném lưới: địch gần cây trong vùng bị trói chặt vào cây.",
+        "Scurry":"Tăng tốc chạy, đi xuyên qua cây và thêm né tránh khi ở trong rừng.",
+        "Sharpshooter":"Ngắm bắn một phát cực mạnh theo đường thẳng: càng gồng lâu càng đau và làm chậm mạnh.",
+        "Hunter's Boomerang":"Ném boomerang gây sát thương và giảm kháng phép của địch trúng đòn.",
+        "Decoy":"Tạo mồi nhử tàng hình: khi bị phá sẽ nổ thành Bushwhack và nạp cho Hoodwink một charge Sharpshooter.",
+        "Torrent":"Gọi cột nước phun lên sau độ trễ: hất tung, gây sát thương và làm chậm.",
+        "Tidebringer":"Đòn đánh định kỳ chém lan hình nón, cộng sát thương lớn lên cả cụm địch.",
+        "X Marks the Spot":"Đánh dấu một đơn vị rồi kéo nó trở lại đúng vị trí bị đánh dấu sau vài giây.",
+        "Ghostship":"Triệu hồi tàu ma lao vào chiến trường: sát thương, choáng diện rộng và buff giảm sát thương nhận cho đồng đội.",
+        "Tidal Wave":"Sóng thần đẩy lùi toàn bộ địch theo một hướng và gây sát thương.",
+        "Admiral's Rum":"Buff cho đồng minh: tăng tốc chạy và trì hoãn một phần sát thương nhận vào để tính sau.",
+        "Overwhelming Odds":"Nổ năng lượng theo số địch trong vùng: càng đông càng đau, cộng tốc chạy và tốc đánh cho Legion Commander.",
+        "Press the Attack":"Xóa debuff cho một đồng minh, cộng tốc đánh và hồi máu theo thời gian.",
+        "Moment of Courage":"Nội tại: khi bị đánh có cơ hội phản đòn ngay lập tức kèm hút máu.",
+        "Gladiators, Unite!":"Chiêu cuối bản Midway: triệu hồi các đấu sĩ Stonehall vào đấu trường hỗ trợ giao tranh.",
+        "Outfight Them!":"Thách đấu một kẻ địch: hai bên khóa nhau bằng đòn đánh thường, thắng đấu được cộng sát thương vĩnh viễn.",
+        "Dragon Slave":"Phóng sóng lửa theo đường thẳng, đốt mọi địch trên đường đi.",
+        "Light Strike Array":"Gọi cột lửa nổ tại điểm chọn sau độ trễ ngắn: choáng và gây sát thương.",
+        "Fiery Soul":"Nội tại: mỗi lần dùng skill cộng tốc đánh và tốc chạy, cộng dồn nhiều tầng.",
+        "Laguna Blade":"Sét cực mạnh giáng vào một mục tiêu, sát thương phép khổng lồ để dứt điểm Captain và boss.",
+        "Flame Cloak":"Khoác áo lửa: tăng kháng phép và sát thương phép trong thời gian hiệu lực.",
+        "Slow Burn":"Nội tại bản Midway: sát thương phép của Lina để lại đốt chậm, rút máu địch theo thời gian.",
+        "Whirling Death":"Xoay cưa quanh người: gây sát thương thuần và giảm tạm thời thuộc tính chính của địch trúng đòn.",
+        "Timber Chain":"Bắn xích vào cây rồi kéo người tới đó, gây sát thương cho địch trên đường đi.",
+        "Reactive Armor":"Nội tại: mỗi lần bị đánh cộng giáp và hồi máu, cộng dồn nhiều tầng khi đứng giữa wave.",
+        "Chakram":"Phóng đĩa cưa đứng xoay tại chỗ: sát thương thuần theo thời gian và làm chậm địch trong vùng.",
+        "Flamethrower":"Phun lửa hình nón phía trước mặt, đốt địch theo thời gian.",
+        "Berserker's Call":"Gầm thét ép mọi địch xung quanh phải đánh vào Axe, đồng thời cộng nhiều giáp cho Axe.",
+        "Battle Hunger":"Nguyền một kẻ địch: sát thương theo thời gian và làm chậm, chỉ hết khi nó hạ được một đơn vị.",
+        "Counter Helix":"Nội tại: khi bị đánh đủ số đòn, Axe xoay rìu gây sát thương thuần cho mọi địch quanh người.",
+        "Culling Blade":"Chém kết liễu: mục tiêu dưới ngưỡng máu chết ngay lập tức, cộng tốc cho đồng đội xung quanh.",
+        "One Man Army":"Nội tại: khi không có đồng minh ở gần, một phần giáp của Axe chuyển thành Strength cộng thêm.",
+        "Echo Slash":"Chém hai nhát lan bằng katana, gây sát thương và làm chậm địch phía trước.",
+        "Falcon Rush":"Lướt tới và tăng tốc đánh, đòn đánh tạo thêm bóng chém.",
+        "Grappling Claw":"Phóng vuốt móc kéo tới mục tiêu hoặc địa hình, dùng để mở giao tranh hoặc rút lui.",
+        "Talon Toss":"Ném sai gây sát thương và câm lặng mục tiêu.",
+        "Kazurai Katana":"Thế katana: lối đánh chém xuyên, đánh dấu mục tiêu để dồn sát thương.",
+        "Shodo Sai":"Thế sai: lối đánh cự ly gần thiên về phòng thủ, phản đòn và khóa mục tiêu.",
+        "Raven's Veil":"Kích hoạt màn khói: khó bị nhắm bắn và tăng tốc để đổi vị trí.",
+        "Raptor Dance":"Gồng rồi tung loạt chém cực nhanh quanh người, rất khó bị ngắt giữa chừng.",
+        "Catchy Lick":"Liếm kéo một đơn vị về phía Largo và xóa debuff cơ bản trên người nó.",
+        "Frogstomp":"Dậm đất theo nhịp nhạc: sát thương và làm chậm diện rộng quanh người.",
+        "Croak of Genius":"Bài hát buff cho đồng đội: cường hóa sát thương và hiệu quả skill theo nhịp.",
+        "Amphibian Rhapsody":"Chiêu cuối: trình diễn ca khúc lớn, buff mạnh cho cả đội theo từng nhịp nhạc.",
+        "Bullbelly Blitz":"Lao bụng về phía trước, đẩy và gây sát thương địch trên đường lao.",
+        "Island Elixir":"Chia sẻ dược tửu đảo: hồi phục cho đồng minh.",
+        "Hotfeet Hustle":"Nhịp nhanh chân: tăng tốc chạy cho đồng đội để đổi vị trí hoặc truy đuổi.",
+        "Encore":"Diễn lại hiệu ứng của bài hát đang chạy thêm một nhịp.",
+        "Dispose":"Nắm một đơn vị, địch hay đồng đội, ném qua vai tới vị trí khác: gây sát thương và làm chậm khi tiếp đất.",
+        "Rebound":"Nhảy tới một đơn vị rồi bật tiếp tới điểm chọn, buff tốc chạy cho đồng minh chạm qua.",
+        "Bodyguard":"Đứng kèm bảo vệ một đồng minh: chia sẻ khiên chắn và hỗ trợ khi họ bị tấn công.",
+        "Unleash":"Bùng nổ loạt đòn đánh cực nhanh kèm xung chấn trong thời gian ngắn.",
+        "Special Delivery":"Nội tại bản Midway: định kỳ mang tới một hỗ trợ cho đồng đội.",
+        "Starstorm":"Gọi sao băng rơi xuống địch quanh người, đợt sao thứ hai ưu tiên mục tiêu gần nhất.",
+        "Sacred Arrow":"Bắn mũi tên bay xa: choáng và sát thương tỉ lệ theo quãng đường mũi tên đã bay.",
+        "Leap":"Nhảy vọt về phía trước, cộng tốc chạy và tốc đánh trong chốc lát.",
+        "Solar Flare":"Chiêu bản Midway: bùng sáng gây sát thương và giảm độ chính xác của địch xung quanh.",
+        "Celestial Quiver":"Nội tại: đòn đánh được cường hóa bởi sức mạnh tinh tú.",
+        "Dead Shot":"Bắn viên đạn ma: nảy từ mục tiêu hoặc cây sang địch khác và gây sợ hãi.",
+        "The Calling":"Triệu hồi vòng linh hồn: địch trong vòng bị làm chậm, bước ra khỏi vòng bị câm lặng.",
+        "Gunslinger":"Nội tại: cơ hội bắn thêm một phát đạn ma gây sát thương phép.",
+        "Pierce the Veil":"Hóa thành dạng linh hồn: đòn đánh chuyển thành sát thương phép, miễn nhiễm sát thương vật lý, và kéo dài thêm mỗi khi hạ gục.",
+        "Spectral Blast":"Bắn phát súng linh hồn theo đường thẳng: sát thương và đẩy lùi.",
+        "Supernatural":"Nội tại: Muerta mạnh lên khi ở dạng linh hồn và quanh các linh hồn.",
+        "Scatterblast":"Bắn đạn chùm hình nón cự ly gần: càng gần càng đau, kèm làm chậm.",
+        "Firesnap Cookie":"Ném bánh cho đồng minh hoặc bản thân nhảy vọt tới trước, làm choáng địch ở điểm đáp.",
+        "Lil' Shredder":"Nạp loạt đạn đặc biệt: các đòn đánh kế tiếp nhanh hơn, xa hơn và trừ giáp địch.",
+        "Mortimer Kisses":"Mortimer nã loạt pháo lửa vào vùng chọn: sát thương lớn và để lại vũng lửa đốt theo thời gian.",
+        "Boomstick":"Nội tại bản Midway: khẩu súng ngắn được độ lại, đòn đánh cộng thêm sát thương nổ.",
+        "Shrapnel":"Bắn đạn mảnh vào một vùng: làm chậm và sát thương theo thời gian, có nhiều charge.",
+        "Headshot":"Nội tại: cơ hội gây thêm sát thương và đẩy lùi nhẹ khi đánh thường.",
+        "Take Aim":"Kích hoạt: tăng mạnh tầm đánh và đảm bảo Headshot trong thời gian hiệu lực.",
+        "Assassinate":"Ngắm lâu rồi bắn một phát tầm cực xa gây sát thương lớn vào một mục tiêu.",
+        "Concussive Grenade":"Ném lựu đạn chấn động: đẩy lùi địch và chính Sniper, kèm làm chậm.",
+        "Keen Scope":"Nội tại: tăng tầm đánh và sát thương theo khoảng cách tới mục tiêu.",
+        "Proximity Mines":"Đặt mìn tàng hình: địch tới gần sẽ kích nổ gây sát thương rất lớn.",
+        "Sticky Bomb":"Ném bom dính: bám theo địch ở gần rồi phát nổ, gây sát thương và làm chậm.",
+        "Reactive Tazer":"Kích hoạt lá chắn điện: tăng tốc chạy, kẻ đánh vào bị giật điện và vô hiệu hóa đòn đánh.",
+        "Blast Off!":"Nhảy tới điểm chọn và phát nổ: sát thương lớn cho cả địch lẫn bản thân, kèm câm lặng diện rộng.",
+        "M.A.D.":"Nội tại bản Midway: bày càng nhiều mìn, sát thương nổ của Techies càng được khuếch đại.",
+        "Berserker's Rage":"Đổi qua lại giữa đánh xa và cận chiến; dạng cận chiến cộng tốc chạy, tốc đánh và giáp.",
+        "Whirling Axes":"Ném rìu xoay: bản đánh xa gây sát thương và làm chậm, bản cận chiến gây sát thương và khiến địch trượt đòn.",
+        "Fervor":"Nội tại: đánh liên tục cùng một mục tiêu cộng tốc đánh; đổi mục tiêu là mất hết tầng.",
+        "Battle Trance":"Chiêu cuối: cả đội tăng tốc đánh và hút máu, riêng Troll Warlord không thể chết trong thời gian hiệu lực.",
+        "Battle Stance":"Nội tại bản Midway: cơ chế đổi thế giữa đánh xa và cận chiến của Troll Warlord.",
+        "Venomous Gale":"Phun luồng độc theo đường thẳng: sát thương theo thời gian và làm chậm mạnh, giảm dần theo thời gian.",
+        "Poison Sting":"Nội tại: đòn đánh tẩm độc, gây sát thương theo thời gian và làm chậm.",
+        "Plague Ward":"Cắm ward rắn độc tự động bắn địch; độc của ward cũng áp một phần Poison Sting.",
+        "Noxious Plague":"Lây dịch bệnh lên một mục tiêu: khi nó chết hoặc hết giờ, dịch lan sang địch xung quanh.",
+        "Snakekiss":"Chiêu bản Midway: triệu hồi rắn độc đuổi theo và cắn mục tiêu.",
+        "Aether Remnant":"Đặt tàn ảnh hư không: địch bước vào bị kéo giữ lại và chịu sát thương.",
+        "Dissimilate":"Tan vào hư không rồi bước ra qua một cổng quanh vị trí, gây sát thương diện rộng.",
+        "Resonant Pulse":"Phát vòng năng lượng gây sát thương và tạo khiên hấp thụ theo số địch trúng đòn.",
+        "Astral Step":"Lướt qua chiều không gian tới điểm chọn: gây sát thương mọi địch trên đường, có 2 charge.",
+        "Intrinsic Edge":"Nội tại: tăng sức mạnh skill theo thuộc tính tích lũy của Void Spirit.",
+        "Flux":"Nguyền một kẻ địch đang đứng đơn độc: làm chậm và sát thương theo thời gian; tắt khi có đồng minh của nó đứng cạnh.",
+        "Magnetic Field":"Tạo bong bóng bảo vệ: đồng minh bên trong tăng tốc đánh và né đòn đánh từ bên ngoài vào.",
+        "Spark Wraith":"Đặt ma lửa chờ sẵn: địch tới gần bị truy đuổi và nổ sát thương phép.",
+        "Tempest Double":"Tạo bản sao hoàn chỉnh dùng được cả skill lẫn item, tồn tại trong thời gian ngắn.",
+        "Runic Infusion":"Nội tại bản Midway: nhặt rune để cường hóa bản thân và bản sao.",
+        "Poison Touch":"Nguyền độc lên mục tiêu và lan sang địch xung quanh khi mục tiêu bị đánh, làm chậm tăng dần.",
+        "Shadow Wave":"Sóng bóng tối nảy qua nhiều đồng minh: hồi máu cho họ và gây sát thương cho địch đứng cạnh.",
+        "Shallow Grave":"Giữ một đồng minh không thể chết trong vài giây, kèm tăng hiệu quả hồi phục.",
+        "Nothl Projection":"Tách linh hồn sang chiều Nothl: dùng skill từ vị trí linh hồn trong lúc thân xác an toàn.",
+        "Weave":"Chiêu cuối: cộng giáp cho đồng minh và trừ giáp địch trong vùng theo từng tầng.",
+        "Quas":"Nguyên tố băng: tăng hồi máu cho Invoker; một trong ba nguyên tố dùng để Invoke phép.",
+        "Wex":"Nguyên tố sét: tăng tốc chạy và tốc đánh cho Invoker; một trong ba nguyên tố dùng để Invoke phép.",
+        "Exort":"Nguyên tố lửa: tăng sát thương cho Invoker; một trong ba nguyên tố dùng để Invoke phép.",
+        "Invoke":"Kết hợp 3 nguyên tố đang mang để tạo ra một trong 10 phép của Invoker.",
+        "Cold Snap":"Đóng băng mục tiêu: mỗi lần nhận sát thương, nó bị đóng băng ngắn và chịu thêm sát thương.",
+        "Ghost Walk":"Tàng hình và làm chậm địch xung quanh, đổi lại Invoker tự làm chậm bản thân.",
+        "Ice Wall":"Dựng tường băng: địch chạm vào bị làm chậm cực mạnh và chịu sát thương theo thời gian.",
+        "E.M.P.":"Nổ xung điện từ sau độ trễ: đốt mana địch trong vùng và gây sát thương theo lượng mana đã đốt.",
+        "Tornado":"Thả lốc xoáy bay thẳng: hất tung địch trên đường đi và gây sát thương.",
+        "Alacrity":"Buff cho một đồng minh: tăng mạnh tốc đánh và sát thương.",
+        "Sun Strike":"Gọi tia nắng trời giáng xuống bất kỳ điểm nào trên bản đồ sau độ trễ: sát thương thuần chia đều cho địch trong vùng.",
+        "Forge Spirit":"Triệu hồi linh hồn lửa bắn tầm xa, đòn đánh của nó trừ giáp địch.",
+        "Chaos Meteor":"Thả thiên thạch lửa lăn theo đường thẳng: sát thương lớn và để lại vệt cháy.",
+        "Deafening Blast":"Thổi sóng xung kích: đẩy lùi, vô hiệu hóa đòn đánh và gây sát thương diện rộng.",
+        "Illuminate":"Gồng năng lượng rồi phóng sóng ánh sáng: càng gồng lâu, sóng càng xa và càng đau.",
+        "Blinding Light":"Nổ ánh sáng đẩy lùi địch và khiến đòn đánh thường của chúng bị trượt.",
+        "Chakra Magic":"Bơm mana cho một đồng minh và giảm hồi chiêu các skill của họ đang chờ.",
+        "Spirit Form":"Hóa dạng linh hồn: Illuminate tung ra ngay không cần đứng gồng và chiêu được cường hóa.",
+        "Will-O-Wisp":"Đặt đèn lồng ma: địch xung quanh định kỳ bị thôi miên, bước về phía đèn.",
+        "Spear of Mars":"Phóng giáo: kẻ địch đầu tiên trúng đòn bị ghim vào tường hoặc cây và bị choáng.",
+        "God's Rebuke":"Vung khiên đập diện rộng phía trước: đẩy lùi và gây sát thương chí mạng.",
+        "Bulwark":"Nội tại: tấm khiên chặn phần lớn sát thương từ phía trước và hai bên.",
+        "Arena of Blood":"Dựng đấu trường nhốt địch bên trong; lính đấu trường tấn công kẻ dám áp sát vành arena.",
+        "Dauntless":"Nội tại: càng đông địch xung quanh, Mars càng hồi máu nhanh.",
+        "Fortune's End":"Gồng rồi nổ năng lượng quanh mục tiêu: sát thương theo thời gian gồng và trói chân địch trong vùng.",
+        "Fate's Edict":"Nguyền một đơn vị: miễn nhiễm sát thương phép nhưng không thể đánh thường.",
+        "Purifying Flames":"Gây sát thương phép ngay lập tức rồi hồi máu dần theo thời gian: bắn vào địch để đốt, dùng lên đồng đội phải canh phần hồi sau.",
+        "False Promise":"Trì hoãn mọi sát thương và hồi phục trên một đồng minh: hết giờ mới tính sổ, hồi nhiều hơn sát thương thì sống khỏe.",
+        "Rain of Destiny":"Chiêu bản Midway: cơn mưa định mệnh hồi phục đồng minh và gây sát thương địch trong vùng.",
+        "Diviner's Deck":"Nội tại bản Midway: rút bài định mệnh tạo buff cho đội.",
+        "Charge of Darkness":"Khóa một mục tiêu rồi lao xuyên bản đồ tới đó, gây bash cho địch trên đường lao.",
+        "Bulldoze":"Tăng tốc chạy và kháng hiệu ứng để cú lao vào không bị chặn giữa chừng.",
+        "Greater Bash":"Nội tại: cơ hội bash khi đánh, gây sát thương theo tốc chạy và đẩy lùi mục tiêu.",
+        "Nether Strike":"Nhảy tới một mục tiêu và giáng Greater Bash cực mạnh kèm sát thương lớn.",
+        "Empowering Haste":"Hào quang tăng tốc chạy cho cả đội dựa trên tốc chạy của Spirit Breaker.",
+        "Earthshock":"Dậm đất: gây sát thương và làm chậm diện rộng quanh người.",
+        "Overpower":"Tăng tốc đánh cực mạnh cho vài đòn đánh kế tiếp.",
+        "Fury Swipes":"Nội tại: đòn đánh lên cùng một mục tiêu gây thêm sát thương tăng dần theo số tầng tích lũy.",
+        "Enrage":"Gầm giận: giảm mạnh sát thương nhận vào, xóa debuff và tăng kháng hiệu ứng.",
+        "Maul":"Nội tại bản Midway: đòn đánh nặng gây thêm sát thương theo lượng máu của mục tiêu.",
+        "Shackleshot":"Trói mục tiêu vào kẻ địch hoặc cây phía sau nó: cả hai bị choáng lâu.",
+        "Powershot":"Gồng bắn mũi tên xuyên đường thẳng: sát thương lớn, giảm dần theo số mục tiêu xuyên qua.",
+        "Windrun":"Tăng tốc chạy và né toàn bộ đòn đánh thường trong thời gian hiệu lực.",
+        "Focus Fire":"Dồn toàn bộ tốc độ đánh vào một mục tiêu, đổi lại giảm sát thương mỗi đòn.",
+        "Tailwind":"Nội tại: mỗi lần dùng skill, Windranger cộng tốc chạy cho bản thân và đồng minh ở gần."
+      };
+      var ATTR = {"Axe":"Strength","Kez":"Agility","Largo":"Strength","Marci":"Universal","Mirana":"Agility","Muerta":"Intelligence","Sniper":"Agility","Troll Warlord":"Agility","Void Spirit":"Universal","Invoker":"Universal","Keeper of the Light":"Intelligence","Mars":"Strength","Oracle":"Intelligence","Spirit Breaker":"Strength","Ursa":"Agility","Windranger":"Universal"};
+      var GROUP_TXT = {free:"Hero khởi đầu (Starter)", cog:"Hero mở bằng Cogs", wave2:"Hero Wave 2 — Chapter 2: The Summoning"};
+      var ANT_SUGGEST = {
+        "Crystal Maiden":["Spell Prism","Timeless Relic","Wand of the Brine"],
+        "Dark Seer":["Force Boots","Telescope","Trickster Cloak"],
+        "Gyrocopter":["Ballista","Telescope","Elven Tunic"],
+        "Hoodwink":["Ballista","Elven Tunic","Telescope"],
+        "Kunkka":["Havoc Hammer","Trident","Minotaur Horn"],
+        "Legion Commander":["Paladin Sword","Havoc Hammer","Trident"],
+        "Lina":["Devil's Will","Spell Prism","Timeless Relic"],
+        "Timbersaw":["Giant's Ring","Minotaur Horn","Paladin Sword"],
+        "Axe":["Minotaur Horn","Giant's Ring","Havoc Hammer"],
+        "Kez":["Khanda","Penta-Edged Sword","Elven Tunic"],
+        "Largo":["Force Boots","Wand of the Brine","Timeless Relic"],
+        "Marci":["Paladin Sword","Force Boots","Minotaur Horn"],
+        "Mirana":["Ballista","Elven Tunic","Khanda"],
+        "Muerta":["Khanda","Devil's Will","Spell Prism"],
+        "Snapfire":["Ballista","Havoc Hammer","Telescope"],
+        "Sniper":["Ballista","Telescope","Watcher's Gaze"],
+        "Techies":["Spell Prism","Book of the Dead","Timeless Relic"],
+        "Troll Warlord":["Penta-Edged Sword","Trident","Elven Tunic"],
+        "Venomancer":["Wand of the Brine","Spell Prism","Book of the Dead"],
+        "Void Spirit":["Spell Prism","Khanda","Trickster Cloak"],
+        "Arc Warden":["Ballista","Spell Prism","Elven Tunic"],
+        "Dazzle":["Wand of the Brine","Timeless Relic","Force Boots"],
+        "Invoker":["Devil's Will","Spell Prism","Timeless Relic"],
+        "Keeper of the Light":["Wand of the Brine","Timeless Relic","Telescope"],
+        "Mars":["Havoc Hammer","Minotaur Horn","Trident"],
+        "Oracle":["Wand of the Brine","Force Boots","Timeless Relic"],
+        "Spirit Breaker":["Minotaur Horn","Force Boots","Havoc Hammer"],
+        "Ursa":["Penta-Edged Sword","Paladin Sword","Minotaur Horn"],
+        "Windranger":["Ballista","Khanda","Elven Tunic"]
+      };
+
+      /* ----- trang chi tiet hero noi bo (#/hero/<slug>) ----- */
+      var homeMain = document.getElementById('top');
+      var heroPage = document.getElementById('heroPage');
+      function heroSlug(h){ return h.slug || SLUGS[h.img] || ''; }
+      function goHero(h){ var s = heroSlug(h); if(s) location.hash = '#/hero/' + s; }
       function findHero(name){ for(var i=0;i<HEROES.length;i++){ if(HEROES[i].n === name) return HEROES[i]; } return null; }
+      function findHeroBySlug(s){ for(var i=0;i<HEROES.length;i++){ if(heroSlug(HEROES[i]) === s) return HEROES[i]; } return null; }
+      function starterOf(name){ for(var i=0;i<STARTERS.length;i++){ if(STARTERS[i].name === name) return STARTERS[i]; } return null; }
+      function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;'); }
+
+      function renderHeroPage(h){
+        var u = UNLOCK[h.g], st = starterOf(h.n);
+        var attr = (st && st.attr) || ATTR[h.n] || '';
+        document.getElementById('hpImg').src = IMG[h.img] || '';
+        document.getElementById('hpImg').alt = 'Chan dung ' + h.n;
+        document.getElementById('hpName').textContent = h.n;
+        document.getElementById('hpMeta').innerHTML =
+          '<span class="tbadge t'+h.t+'">Bậc '+h.t+'</span>'
+          + '<span class="unlock '+u.c+'">'+u.t+'</span>'
+          + '<span class="grp">'+GROUP_TXT[h.g]+'</span>'
+          + (attr ? '<span class="grp">Thuộc tính chính: '+attr+'</span>' : '');
+        document.getElementById('hpIntro').textContent = st ? st.desc : h.role;
+        document.getElementById('hpRole').textContent = st ? ('Vai trò trong đội: ' + h.role) : '';
+        document.getElementById('hpAbilities').innerHTML = h.ab.map(function(a){
+          return '<div class="abcard"><b>'+esc(a)+'</b><p>'+esc(AB_VI[a] || 'Skill riêng của hero trong Midway of Madness — xem thêm các Augments liên quan ngay bên dưới để biết hướng nâng cấp.')+'</p></div>';
+        }).join('');
+        document.getElementById('hpSouvNote').textContent = h.n + ' có đủ ' + h.s.length + ' Souvenirs độc quyền (mỗi hero 4 món, riêng Invoker 5 món), nằm trong kho Main 16 món của hero. Kèm theo mỗi món là các Souvenir Augments của riêng nó nếu có.';
+        document.getElementById('hpSouv').innerHTML = h.s.map(function(x){
+          var augs = [];
+          if(typeof SOUV_AUG !== 'undefined'){ SOUV_AUG.forEach(function(sa){ if(sa.indexOf(x + ' — ') === 0) augs.push(sa.slice(x.length + 3)); }); }
+          return '<div class="svitem"><b>'+esc(x)+'</b><span class="ex">Exclusive · '+esc(h.n)+'</span>'
+            + (augs.length ? '<p>Souvenir Augments: '+esc(augs.join(' · '))+'</p>' : '<p>Souvenir độc quyền của '+esc(h.n)+' trong kho Main.</p>')
+            + '</div>';
+        }).join('');
+        document.getElementById('hpPools').innerHTML =
+          '<div class="poolcard"><h4>Main pool — 16 món</h4><p>Gồm '+h.s.length+' Souvenirs Exclusive ở trên và '+(16 - h.s.length)+' món Shared Main dùng chung theo archetype của hero. Đây là kho draft chính trong 30 giây đầu mỗi phòng: ưu tiên món Exclusive đổi hẳn cách vận hành skill cốt lõi của '+esc(h.n)+'.</p></div>'
+          + '<div class="poolcard"><h4>Flex pool — 15–19 món</h4><p>Kho phụ thiên về tiện ích và kinh tế. Các món Universal Flex như Unicycle, Shopkeeper\'s Favor và Goblin\'s Greed xuất hiện ở cả 29 heroes; phần còn lại thay đổi theo archetype. Souvenirs không giới hạn số lượng mang theo trong một lượt chơi.</p></div>';
+        var skillAugs = [];
+        if(typeof SKILL_AUG !== 'undefined'){
+          SKILL_AUG.forEach(function(sa){
+            for(var i=0;i<h.ab.length;i++){ if(sa.indexOf(h.ab[i] + ' — ') === 0){ skillAugs.push(sa); break; } }
+          });
+        }
+        document.getElementById('hpAugNote').innerHTML = skillAugs.length
+          ? ('Có ' + skillAugs.length + ' Augments gắn trực tiếp vào bộ skill của ' + esc(h.n) + ' (chưa kể Augments socket và Eldritch dùng chung). Tra cứu đầy đủ ở <a href="#augments">mục Augments</a> của trang.')
+          : 'Tra cứu các Augments socket và Eldritch dùng chung ở <a href="#augments">mục Augments</a> của trang.';
+        document.getElementById('hpAug').innerHTML = skillAugs.slice(0, 24).map(function(sa){ return '<span>'+esc(sa)+'</span>'; }).join('')
+          + (skillAugs.length > 24 ? '<span>… và ' + (skillAugs.length - 24) + ' Augments nữa</span>' : '');
+        var antHtml = '';
+        if(typeof ANTIQUES !== 'undefined'){
+          (ANT_SUGGEST[h.n] || []).forEach(function(name){
+            for(var i=0;i<ANTIQUES.length;i++){
+              if(ANTIQUES[i].n === name){
+                var a = ANTIQUES[i];
+                antHtml += '<div class="antcard"><h3>'+esc(a.n)+(a.p ? ' <span class="prio" style="background:var(--gold)">Ưu tiên '+a.p+'</span>' : '')+' <span class="gold">'+a.gold.toLocaleString('vi-VN')+' Gold</span></h3><div class="comp">Ghép từ: <b>'+esc(a.comp)+'</b></div><p>'+esc(a.fx)+'</p></div>';
+                break;
+              }
+            }
+          });
+        }
+        document.getElementById('hpAnt').innerHTML = antHtml || '<p style="color:var(--muted)">Xem gợi ý Antiques theo lối chơi ở mục Antiques của trang.</p>';
+        document.getElementById('hpTip').textContent = h.tip;
+        var idx = HEROES.indexOf(h);
+        var prev = HEROES[(idx + HEROES.length - 1) % HEROES.length];
+        var next = HEROES[(idx + 1) % HEROES.length];
+        var pv = document.getElementById('hpPrev'), nx = document.getElementById('hpNext');
+        pv.href = '#/hero/' + heroSlug(prev); pv.innerHTML = '&larr; ' + esc(prev.n);
+        nx.href = '#/hero/' + heroSlug(next); nx.innerHTML = esc(next.n) + ' &rarr;';
+      }
+
+      var HOME_TITLE = 'Midway of Madness tiếng Việt — Dota 2 · Patch 7.42a';
+      function applyRoute(){
+        var m = /^#\/hero\/(.+)$/.exec(location.hash || '');
+        var h = m ? findHeroBySlug(decodeURIComponent(m[1])) : null;
+        if(h){
+          renderHeroPage(h);
+          homeMain.hidden = true;
+          heroPage.hidden = false;
+          document.title = h.n + ' — Midway of Madness tiếng Việt';
+          window.scrollTo(0, 0);
+        } else {
+          var wasDetail = homeMain.hidden;
+          homeMain.hidden = false;
+          heroPage.hidden = true;
+          document.title = HOME_TITLE;
+          if(wasDetail && location.hash && location.hash.charAt(1) !== '/'){
+            var el = document.getElementById(location.hash.slice(1));
+            if(el) el.scrollIntoView();
+          }
+        }
+      }
+      window.addEventListener('hashchange', applyRoute);
+      document.addEventListener('DOMContentLoaded', applyRoute);
 
       var roster = document.getElementById('roster');
       STARTERS.forEach(function(h){
@@ -633,7 +955,7 @@
         var d = document.createElement('button'); d.className='hcard'; d.type='button';
         d.innerHTML = '<img class="top" src="'+(IMG[h.img]||'')+'" alt="'+h.name+'" loading="lazy" />'
           + '<div class="hb"><h3>'+h.name+'</h3><div class="attr '+h.cls+'">'+h.attr+'</div><p>'+h.desc+'</p><div class="view">Xem chi tiết hero →</div></div>';
-        d.addEventListener('click', function(){ if(full) openHero(full); });
+        d.addEventListener('click', function(){ if(full) goHero(full); });
         roster.appendChild(d);
       });
 
@@ -655,7 +977,7 @@
             + '<p>'+h.role+'</p>'
             + '<div class="souv"><span>Souvenirs độc quyền:</span> '+h.s.join(' · ')+'</div>'
             + '<div class="view">Xem chi tiết →</div></div>';
-          d.addEventListener('click', function(){ openHero(h); });
+          d.addEventListener('click', function(){ goHero(h); });
           grid.appendChild(d);
         });
         count.textContent = 'Hiển thị ' + shown + ' / 29 heroes';
